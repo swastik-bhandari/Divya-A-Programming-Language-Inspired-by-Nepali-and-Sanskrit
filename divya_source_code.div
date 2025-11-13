@@ -1,0 +1,4 @@
+sankhya x = 12;
+sankhya y = 18;
+sankhya z = x + y * 10;
+vhana z;
